@@ -1,0 +1,41 @@
+{
+  "fc1.weight": {
+    "shape": [
+      32,
+      30
+    ],
+    "requires_grad": true
+  },
+  "fc1.bias": {
+    "shape": [
+      32
+    ],
+    "requires_grad": true
+  },
+  "fc2.weight": {
+    "shape": [
+      16,
+      32
+    ],
+    "requires_grad": true
+  },
+  "fc2.bias": {
+    "shape": [
+      16
+    ],
+    "requires_grad": true
+  },
+  "output.weight": {
+    "shape": [
+      1,
+      16
+    ],
+    "requires_grad": true
+  },
+  "output.bias": {
+    "shape": [
+      1
+    ],
+    "requires_grad": true
+  }
+}

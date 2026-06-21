@@ -1,0 +1,12 @@
+{
+  "cross_correlation_matches_pytorch": true,
+  "max_pooling_matches_pytorch": true,
+  "average_pooling_matches_pytorch": true,
+  "max_abs_error_correlation": 0.0,
+  "max_abs_error_max_pooling": 0.0,
+  "max_abs_error_average_pooling": 0.0,
+  "conv_28_kernel3_padding0_stride1": 26,
+  "conv_28_kernel3_padding1_stride1": 28,
+  "conv_28_kernel3_padding1_stride2": 14,
+  "pool_28_kernel2_stride2": 14
+}

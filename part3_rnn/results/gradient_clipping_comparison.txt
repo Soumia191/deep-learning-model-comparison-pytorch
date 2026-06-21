@@ -1,0 +1,7 @@
+Experience gradient clipping sur GRU pendant 2 epochs
+
+sans clipping: train_loss=4.8689, val_loss=4.7400, perplexity=114.4322, grad_norm_moyenne=0.6162
+avec clipping norm=1.0: train_loss=4.8796, val_loss=4.7474, perplexity=115.2821, grad_norm_moyenne=0.6370
+
+Interpretation: le clipping borne la norme des gradients avant optimizer.step().
+Sur ce petit corpus, l'effet est surtout pedagogique; il aide a prevenir des gradients instables sur des sequences plus longues.

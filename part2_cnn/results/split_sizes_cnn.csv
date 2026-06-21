@@ -1,0 +1,2 @@
+train,validation,test,random_state,normalized
+54000,6000,10000,42,True

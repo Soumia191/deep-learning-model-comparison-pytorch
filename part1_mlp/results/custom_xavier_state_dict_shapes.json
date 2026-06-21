@@ -1,0 +1,23 @@
+{
+  "fc1.weight": [
+    32,
+    30
+  ],
+  "fc1.bias": [
+    32
+  ],
+  "fc2.weight": [
+    16,
+    32
+  ],
+  "fc2.bias": [
+    16
+  ],
+  "output.weight": [
+    1,
+    16
+  ],
+  "output.bias": [
+    1
+  ]
+}

@@ -1,0 +1,5 @@
+operation,input,kernel,padding,stride,output
+conv,28,3,0,1,26
+conv,28,3,1,1,28
+conv,28,3,1,2,14
+pool,28,2,0,2,14

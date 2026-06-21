@@ -1,0 +1,41 @@
+{
+  "0.weight": {
+    "shape": [
+      32,
+      30
+    ],
+    "requires_grad": true
+  },
+  "0.bias": {
+    "shape": [
+      32
+    ],
+    "requires_grad": true
+  },
+  "3.weight": {
+    "shape": [
+      16,
+      32
+    ],
+    "requires_grad": true
+  },
+  "3.bias": {
+    "shape": [
+      16
+    ],
+    "requires_grad": true
+  },
+  "5.weight": {
+    "shape": [
+      1,
+      16
+    ],
+    "requires_grad": true
+  },
+  "5.bias": {
+    "shape": [
+      1
+    ],
+    "requires_grad": true
+  }
+}

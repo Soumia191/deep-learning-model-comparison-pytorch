@@ -1,0 +1,71 @@
+EN: we speak french
+FR reference: nous parlons francais
+Greedy: nous voyons la voiture
+Beam search: nous voyons la voiture
+BLEU simplifie beam: 0.3162
+
+EN: the tree is green
+FR reference: l arbre est vert
+Greedy: la est est
+Beam search: il est est
+BLEU simplifie beam: 0.2925
+
+EN: we see the bird
+FR reference: nous voyons l oiseau
+Greedy: nous voyons la voiture
+Beam search: nous voyons la voiture
+BLEU simplifie beam: 0.5477
+
+EN: they are calm
+FR reference: ils sont calmes
+Greedy: nous voyons la
+Beam search: nous voyons
+BLEU simplifie beam: 0.2476
+
+EN: they are late
+FR reference: ils sont en retard
+Greedy: nous voyons la
+Beam search: nous voyons
+BLEU simplifie beam: 0.1502
+
+EN: he is ready
+FR reference: il est pret
+Greedy: la est est
+Beam search: il est est
+BLEU simplifie beam: 0.7071
+
+EN: i am hungry
+FR reference: je suis affame
+Greedy: je vois la
+Beam search: je vois la voiture
+BLEU simplifie beam: 0.3162
+
+EN: i am thirsty
+FR reference: je suis assoiffe
+Greedy: je vois la
+Beam search: je vois la voiture
+BLEU simplifie beam: 0.3162
+
+EN: i see the window
+FR reference: je vois la fenetre
+Greedy: je vois la voiture
+Beam search: je vois la voiture
+BLEU simplifie beam: 0.7746
+
+EN: the house is big
+FR reference: la maison est grande
+Greedy: la est est
+Beam search: il est est
+BLEU simplifie beam: 0.2925
+
+EN: he is tired
+FR reference: il est fatigue
+Greedy: la est est
+Beam search: il est est
+BLEU simplifie beam: 0.7071
+
+EN: open the window
+FR reference: ouvre la fenetre
+Greedy: tu vois la
+Beam search: tu vois la voiture
+BLEU simplifie beam: 0.3162

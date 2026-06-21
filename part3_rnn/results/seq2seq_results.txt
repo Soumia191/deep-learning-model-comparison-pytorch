@@ -1,0 +1,3 @@
+Validation loss finale: 2.5956
+Perplexite validation: 13.4042
+BLEU simplifie moyen sur exemples test: 0.4154

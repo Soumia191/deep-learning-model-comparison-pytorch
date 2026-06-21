@@ -1,0 +1,251 @@
+source_en,target_fr
+i am happy,je suis heureux
+i am sad,je suis triste
+i am tired,je suis fatigue
+i am ready,je suis pret
+i am here,je suis ici
+i am late,je suis en retard
+i am early,je suis en avance
+i am hungry,je suis affame
+i am thirsty,je suis assoiffe
+i am calm,je suis calme
+you are happy,tu es heureux
+you are sad,tu es triste
+you are tired,tu es fatigue
+you are ready,tu es pret
+you are here,tu es ici
+you are late,tu es en retard
+you are early,tu es en avance
+you are hungry,tu es affame
+you are thirsty,tu es assoiffe
+you are calm,tu es calme
+he is happy,il est heureux
+he is sad,il est triste
+he is tired,il est fatigue
+he is ready,il est pret
+he is here,il est ici
+he is late,il est en retard
+he is early,il est en avance
+he is hungry,il est affame
+he is thirsty,il est assoiffe
+he is calm,il est calme
+she is happy,elle est heureuse
+she is sad,elle est triste
+she is tired,elle est fatiguee
+she is ready,elle est prete
+she is here,elle est ici
+she is late,elle est en retard
+she is early,elle est en avance
+she is hungry,elle est affamee
+she is thirsty,elle est assoiffee
+she is calm,elle est calme
+we are happy,nous sommes heureux
+we are sad,nous sommes tristes
+we are tired,nous sommes fatigues
+we are ready,nous sommes prets
+we are here,nous sommes ici
+we are late,nous sommes en retard
+we are early,nous sommes en avance
+we are hungry,nous sommes affames
+we are thirsty,nous sommes assoiffes
+we are calm,nous sommes calmes
+they are happy,ils sont heureux
+they are sad,ils sont tristes
+they are tired,ils sont fatigues
+they are ready,ils sont prets
+they are here,ils sont ici
+they are late,ils sont en retard
+they are early,ils sont en avance
+they are hungry,ils sont affames
+they are thirsty,ils sont assoiffes
+they are calm,ils sont calmes
+i like music,j aime la musique
+i like tea,j aime le the
+i like coffee,j aime le cafe
+i like books,j aime les livres
+i like school,j aime l ecole
+i like apples,j aime les pommes
+i like bread,j aime le pain
+i like water,j aime l eau
+i like cats,j aime les chats
+i like dogs,j aime les chiens
+you like music,tu aimes la musique
+you like tea,tu aimes le the
+you like coffee,tu aimes le cafe
+you like books,tu aimes les livres
+you like school,tu aimes l ecole
+you like apples,tu aimes les pommes
+you like bread,tu aimes le pain
+you like water,tu aimes l eau
+you like cats,tu aimes les chats
+you like dogs,tu aimes les chiens
+we like music,nous aimons la musique
+we like tea,nous aimons le the
+we like coffee,nous aimons le cafe
+we like books,nous aimons les livres
+we like school,nous aimons l ecole
+we like apples,nous aimons les pommes
+we like bread,nous aimons le pain
+we like water,nous aimons l eau
+we like cats,nous aimons les chats
+we like dogs,nous aimons les chiens
+they like music,ils aiment la musique
+they like tea,ils aiment le the
+they like coffee,ils aiment le cafe
+they like books,ils aiment les livres
+they like school,ils aiment l ecole
+they like apples,ils aiment les pommes
+they like bread,ils aiment le pain
+they like water,ils aiment l eau
+they like cats,ils aiment les chats
+they like dogs,ils aiment les chiens
+i see the house,je vois la maison
+i see the car,je vois la voiture
+i see the tree,je vois l arbre
+i see the river,je vois la riviere
+i see the city,je vois la ville
+i see the garden,je vois le jardin
+i see the street,je vois la rue
+i see the door,je vois la porte
+i see the window,je vois la fenetre
+i see the bird,je vois l oiseau
+you see the house,tu vois la maison
+you see the car,tu vois la voiture
+you see the tree,tu vois l arbre
+you see the river,tu vois la riviere
+you see the city,tu vois la ville
+you see the garden,tu vois le jardin
+you see the street,tu vois la rue
+you see the door,tu vois la porte
+you see the window,tu vois la fenetre
+you see the bird,tu vois l oiseau
+we see the house,nous voyons la maison
+we see the car,nous voyons la voiture
+we see the tree,nous voyons l arbre
+we see the river,nous voyons la riviere
+we see the city,nous voyons la ville
+we see the garden,nous voyons le jardin
+we see the street,nous voyons la rue
+we see the door,nous voyons la porte
+we see the window,nous voyons la fenetre
+we see the bird,nous voyons l oiseau
+go home,rentre a la maison
+go now,va maintenant
+go slowly,va lentement
+go quickly,va rapidement
+come here,viens ici
+come now,viens maintenant
+come tomorrow,viens demain
+come today,viens aujourd hui
+open the door,ouvre la porte
+open the window,ouvre la fenetre
+close the door,ferme la porte
+close the window,ferme la fenetre
+read the book,lis le livre
+write the letter,ecris la lettre
+drink water,bois de l eau
+eat bread,mange du pain
+take the bus,prends le bus
+take the train,prends le train
+call me,appelle moi
+help me,aide moi
+the house is small,la maison est petite
+the house is big,la maison est grande
+the car is red,la voiture est rouge
+the car is blue,la voiture est bleue
+the tree is green,l arbre est vert
+the river is cold,la riviere est froide
+the city is quiet,la ville est calme
+the garden is beautiful,le jardin est beau
+the street is long,la rue est longue
+the door is open,la porte est ouverte
+the window is closed,la fenetre est fermee
+the book is new,le livre est nouveau
+the letter is short,la lettre est courte
+the train is fast,le train est rapide
+the bus is slow,le bus est lent
+the tea is hot,le the est chaud
+the coffee is strong,le cafe est fort
+the water is fresh,l eau est fraiche
+the bread is good,le pain est bon
+the apple is sweet,la pomme est sucree
+where is the station,ou est la gare
+where is the school,ou est l ecole
+where is the market,ou est le marche
+where is the hotel,ou est l hotel
+where is the museum,ou est le musee
+where is the hospital,ou est l hopital
+where is the bank,ou est la banque
+where is the park,ou est le parc
+where is the cafe,ou est le cafe
+where is the bridge,ou est le pont
+i need help,j ai besoin d aide
+i need water,j ai besoin d eau
+i need food,j ai besoin de nourriture
+i need time,j ai besoin de temps
+i need money,j ai besoin d argent
+i need a ticket,j ai besoin d un billet
+i need a map,j ai besoin d une carte
+i need a room,j ai besoin d une chambre
+i need a doctor,j ai besoin d un medecin
+i need a taxi,j ai besoin d un taxi
+can you help me,peux tu m aider
+can you call me,peux tu m appeler
+can you wait,peux tu attendre
+can you repeat,peux tu repeter
+can you open it,peux tu l ouvrir
+can you close it,peux tu le fermer
+can you read it,peux tu le lire
+can you write it,peux tu l ecrire
+can you come,peux tu venir
+can you go,peux tu partir
+good morning,bonjour
+good evening,bonsoir
+good night,bonne nuit
+thank you,merci
+thank you very much,merci beaucoup
+see you tomorrow,a demain
+see you soon,a bientot
+excuse me,excuse moi
+i am sorry,je suis desole
+no problem,pas de probleme
+today is monday,aujourd hui est lundi
+today is tuesday,aujourd hui est mardi
+today is wednesday,aujourd hui est mercredi
+today is thursday,aujourd hui est jeudi
+today is friday,aujourd hui est vendredi
+today is saturday,aujourd hui est samedi
+today is sunday,aujourd hui est dimanche
+tomorrow is monday,demain est lundi
+tomorrow is tuesday,demain est mardi
+tomorrow is friday,demain est vendredi
+it is raining,il pleut
+it is snowing,il neige
+it is sunny,il fait soleil
+it is cold,il fait froid
+it is warm,il fait chaud
+it is windy,il y a du vent
+it is late,il est tard
+it is early,il est tot
+it is possible,c est possible
+it is impossible,c est impossible
+i walk to school,je marche vers l ecole
+i walk to work,je marche vers le travail
+i drive to work,je conduis au travail
+i take the train,je prends le train
+i take the bus,je prends le bus
+i study french,j etudie le francais
+i study english,j etudie l anglais
+i speak french,je parle francais
+i speak english,je parle anglais
+i understand,je comprends
+we walk to school,nous marchons vers l ecole
+we walk to work,nous marchons vers le travail
+we drive to work,nous conduisons au travail
+we take the train,nous prenons le train
+we take the bus,nous prenons le bus
+we study french,nous etudions le francais
+we study english,nous etudions l anglais
+we speak french,nous parlons francais
+we speak english,nous parlons anglais
+we understand,nous comprenons

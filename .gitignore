@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+env/
+*.log
+.ipynb_checkpoints/
+
+# Dataset Fashion-MNIST téléchargeable automatiquement
+part2_cnn/data/FashionMNIST/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
